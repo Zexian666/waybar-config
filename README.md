@@ -1,3 +1,3 @@
 # waybar-config
 
-![Waybar Preview](preview.png)
+![Waybar Preview](sc.png)
