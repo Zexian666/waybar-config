@@ -1,0 +1,108 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font", "Noto Sans", sans-serif;
+    font-size: 13px;
+    min-height: 0;
+}
+
+/* Bar transparan penuh, tidak ada latar panjang */
+window#waybar {
+    background: transparent;
+    color: #5a2233;
+}
+
+window#waybar.hidden {
+    opacity: 0.2;
+}
+
+/* Basis pill: sakura muda lebih pekat */
+#clock,
+#cpu,
+#memory,
+#network,
+#pulseaudio,
+#battery {
+    padding: 2px 12px;
+    margin: 4px 4px;
+    border-radius: 999px;
+    box-shadow: 0 2px 6px rgba(160, 60, 90, 0.35);
+    transition: all 0.15s ease;
+    font-weight: 600;
+}
+
+/* Warna aksen per modul, lebih jenuh */
+#clock {
+    background: rgba(255, 182, 205, 0.92);
+    color: #7a1f3d;
+    font-weight: 700;
+    padding: 2px 16px;
+}
+
+#cpu {
+    background: rgba(255, 200, 215, 0.90);
+    color: #8a2a45;
+}
+
+#memory {
+    background: rgba(255, 190, 210, 0.90);
+    color: #7d2240;
+}
+
+#network {
+    background: rgba(255, 170, 195, 0.90);
+    color: #6e1d38;
+}
+
+#pulseaudio {
+    background: rgba(255, 210, 220, 0.90);
+    color: #8f2e48;
+}
+
+#battery {
+    background: rgba(255, 160, 185, 0.90);
+    color: #661a33;
+}
+
+/* Hover: lebih terang + bayangan pink lebih dalam */
+#clock:hover,
+#cpu:hover,
+#memory:hover,
+#network:hover,
+#pulseaudio:hover,
+#battery:hover {
+    background: rgba(255, 235, 242, 0.98);
+    box-shadow: 0 3px 10px rgba(200, 80, 120, 0.55);
+}
+
+/* Status berubah warna */
+#battery.warning {
+    background: rgba(255, 215, 160, 0.95);
+    color: #9a5a00;
+}
+
+#battery.critical {
+    background: rgba(255, 150, 170, 0.98);
+    color: #a0002a;
+}
+
+#network.disconnected {
+    background: rgba(255, 150, 170, 0.95);
+    color: #a0002a;
+}
+
+#pulseaudio.muted {
+    background: rgba(220, 190, 200, 0.85);
+    color: #7a5a65;
+}
+
+/* Tooltip */
+tooltip {
+    background: rgba(90, 30, 50, 0.92);
+    border: none;
+    border-radius: 6px;
+}
+
+tooltip label {
+    color: #ffeef2;
+}
